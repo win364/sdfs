@@ -31,6 +31,14 @@
       "dest": "/api/manifest.js"
     },
     {
+      "src": "/favicon.ico",
+      "dest": "/favicon.svg"
+    },
+    {
+      "src": "/mines",
+      "dest": "/index.html"
+    },
+    {
       "src": "/mines/(.*)",
       "dest": "/mines/$1"
     },
